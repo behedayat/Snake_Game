@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game - Pro Edition</title>
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <div class="header">
+        <img src="https://static.vecteezy.com/system/resources/previews/022/142/340/large_2x/cute-snake-cartoon-illustration-isolated-on-white-background-vector.jpg" width="85px" alt="Snake Logo">
+    </div>
+
+    <section class="game-container">
+        <h1>Snake Game</h1>
+
+        <div class="controls-top">
+            <button id="start">Start Game</button>
+            <button id="pause" disabled>Pause</button>
+        </div>
+
+        <div class="radio">
+            <label><input type="radio" id="easy" name="difficulty"> Easy</label>
+            <label><input type="radio" id="hard" name="difficulty"> Hard</label>
+        </div>
+
+        <div class="scoreboard">
+            <h2>Score: <span id="score">0</span></h2>
+            <h2>High Score: <span id="high-score">0</span></h2>
+        </div>
+
+        <div id="grid"></div>
+        <div id="error"></div>
+
+      
+        <div class="mobile-controls">
+            <button class="dir-btn" id="up">▲</button>
+            <div class="mid-btns">
+                <button class="dir-btn" id="left">◀</button>
+                <button class="dir-btn" id="down">▼</button>
+                <button class="dir-btn" id="right">▶</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
